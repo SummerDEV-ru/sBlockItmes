@@ -1,0 +1,24 @@
+name: sBlockItems
+version: '${project.version}'
+main: me.saminolov.sblockitems.SBlockItems
+api-version: '1.13'
+author: Saminolov | t.me/SummerDEV
+description: Drop items on block break via command toggle with GUI configuration
+
+commands:
+  sblockitems:
+    description: Main sBlockItems command
+    usage: /sbi [gui|reload]
+    aliases: [sbi]
+    permission: sblockitems.use
+
+permissions:
+  sblockitems.use:
+    description: Allows using /sbi to toggle drop mode
+    default: op
+  sblockitems.gui:
+    description: Allows opening the drop configuration GUI
+    default: op
+  sblockitems.reload:
+    description: Allows reloading the plugin config
+    default: op

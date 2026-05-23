@@ -1,0 +1,30 @@
+# sBlockItems Configuration
+# Author: Saminolov | t.me/SummerDEV
+
+# Messages (supports & color codes)
+messages:
+  prefix: "&8[&6sBI&8] "
+  mode-enabled: "&aРежим выдачи предметов &2включён&a!"
+  mode-disabled: "&cРежим выдачи выключен&c!"
+  gui-opened: "&eОткрываю меню настройки..."
+  item-added: "&aПредмет &2{item}&a добавлен в список!"
+  item-removed: "&cПредмет &4{item}&c удалён из списка!"
+  no-item: "&cВозьмите предмет в руку перед добавлением!"
+  no-permission: "&cНедостаточно прав!"
+  reloaded: "&aКонфигурация перезагружена!"
+  list-empty: "&eСписок предметов пуст. Откройте /sbi gui для настройки."
+
+# GUI settings
+gui:
+  title: "&8[&6sBI&8] &eНастройка предметов"
+  size: 54
+  # Slot for the "add item" button
+  add-button-slot: 49
+  # Slot for the "close" button
+  close-button-slot: 53
+  # Slot range for items display (0-44)
+  items-start: 0
+  items-end: 44
+
+# Drop items list (managed via GUI, do not edit manually)
+drops: []
